@@ -1,0 +1,10 @@
+LLM="qwen2.5:1.5b"
+EMBED="sentence-transformers/all-MiniLM-L6-v2"
+CONFIGS={"Improved":(1000,100),"Baseline":(500,100)}
+TOP_K=3
+MIN_SCORE=0.25
+MIN_KEYWORD=0.5
+KEYWORD_WEIGHT=0.4
+MIN_SUPPORT=0.6
+OPTIONS={"temperature":0,"seed":42,"num_ctx":2048,"num_predict":300,"num_thread":4}
+NOT_FOUND="The requested information was not found in the provided document."

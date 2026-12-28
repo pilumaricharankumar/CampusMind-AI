@@ -1,0 +1,9 @@
+streamlit>=1.40,<2
+pymupdf>=1.24
+faiss-cpu>=1.8
+sentence-transformers>=3,<6
+ollama>=0.4
+pandas>=2
+numpy>=1.26
+psutil>=5.9
+openpyxl>=3.1
