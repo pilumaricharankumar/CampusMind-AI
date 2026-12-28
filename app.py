@@ -21,13 +21,14 @@ except Exception as e: st.error(str(e)); st.stop()
 if ss.get("doc")!=up.file_id:
     ss.doc=up.file_id; ss.chat=[]; ss.pop("results",None)
 a,b,c=st.columns(3)
-a.metric("Pages",len(pages)); b.metric("Chunks",len(chunks)); c.metric("Questions answered",len(ss.chat))
+a.metric("Pages",len(pages)); b.metric("Chunks",len(chunks)); box=c.empty(); box.metric("Questions answered",len(ss.chat))
 
 if page=="AI Assistant":
     q=st.chat_input("Ask about the document",disabled=not ready)
     if q:
         try: ss.chat.append({"question":q,**rag.answer(q,index,chunks)})
         except Exception as e: st.error(f"Model error: {e}")
+        box.metric("Questions answered",len(ss.chat))  # redraw after the new answer
     for m in ss.chat:
         st.chat_message("user").write(m["question"])
         with st.chat_message("assistant"):
