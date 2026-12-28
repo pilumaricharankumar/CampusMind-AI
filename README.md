@@ -2,7 +2,7 @@
 Offline question answering over a university PDF, with page citations. Developer: Pilumari Charan Kumar.
 
 ## Setup (Windows, needs internet once)
-1. Install Python 3.11, Git and Ollama.
+1. Install Python 3.12, Git and Ollama.
 2. Double-click `setup.bat` (downloads packages and both models).
 3. Double-click `run.bat`, then upload the PDF.
 

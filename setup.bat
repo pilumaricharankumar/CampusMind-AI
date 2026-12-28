@@ -1,6 +1,6 @@
 @echo off
 cd /d %~dp0
-py -3.11 -m venv .venv
+python -m venv .venv
 call .venv\Scripts\activate
 pip install -r requirements.txt
 ollama pull qwen2.5:1.5b
